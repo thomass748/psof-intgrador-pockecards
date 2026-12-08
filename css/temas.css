@@ -1,0 +1,192 @@
+/* ==========================================================================
+   GLOBAL.CSS — Reset, Variáveis Base, Navbar, Footer e Grids Responsivos
+   ========================================================================== */
+
+:root {
+  --cor-fundo: #0f172a;
+  --cor-superficie: #1e293b;
+  --cor-superficie-hover: #273549;
+  --cor-borda: #334155;
+  --cor-texto: #f8fafc;
+  --cor-texto-suave: #94a3b8;
+  --cor-destaque: #facc15;
+  --cor-destaque-hover: #eab308;
+  --sombra-padrao: 0 10px 25px rgba(0, 0, 0, 0.35);
+  --raio-borda: 14px;
+  --transicao: 0.25s ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* ==========================================================================
+   CABEÇALHO E NAVBAR UNIFICADA (RF02)
+   ========================================================================== */
+
+.cabecalho {
+  background-color: rgba(15, 23, 42, 0.95);
+  border-bottom: 1px solid var(--cor-borda);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(8px);
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 72px;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.logo-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.logo-img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.logo-texto {
+  font-size: 1.35rem;
+  letter-spacing: 0.5px;
+  color: var(--cor-texto);
+}
+
+.logo-texto strong {
+  color: var(--cor-destaque);
+}
+
+.menu-lista {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.menu-link {
+  display: inline-block;
+  padding: 0.5rem 0.95rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--cor-texto-suave);
+  transition: background-color var(--transicao), color var(--transicao);
+}
+
+.menu-link:hover {
+  background-color: var(--cor-superficie);
+  color: var(--cor-texto);
+}
+
+.menu-link.ativo {
+  background-color: var(--cor-destaque);
+  color: #0f172a;
+}
+
+/* ==========================================================================
+   SEÇÃO HERO (INDEX.HTML)
+   ========================================================================== */
+
+.hero {
+  padding: 4rem 0 3.5rem;
+  background: radial-gradient(circle at top right, rgba(250, 204, 21, 0.08), transparent 55%);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 0.85fr;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.badge-projeto {
+  display: inline-block;
+  background-color: rgba(250, 204, 21, 0.14);
+  color: var(--cor-destaque);
+  border: 1px solid rgba(250, 204, 21, 0.35);
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.hero-conteudo h1 {
+  font-size: clamp(1.9rem, 3.5vw, 2.85rem);
+  line-height: 1.2;
+  margin-bottom: 1.1rem;
+}
+
+.hero-descricao {
+  color: var(--cor-texto-suave);
+  font-size: 1.05rem;
+  margin-bottom: 1.75rem;
+  max-width: 60ch;
+}
+
+.hero-acoes {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn-primario,
+.btn-secundario {
+  display: inline-block;
+  padding: 0.65rem 1.25rem;
+  border-radius: var(--raio-borda);
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: background-color var(--transicao), color var(--transicao);
+}
