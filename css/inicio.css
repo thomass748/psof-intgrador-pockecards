@@ -1,8 +1,4 @@
-/* ==========================================================================
-   GLOBAL.CSS — Reset, Variáveis Base, Navbar, Footer e Grids Responsivos
-   ========================================================================== */
-
-:root {
+* {
   --cor-fundo: #0f172a;
   --cor-superficie: #1e293b;
   --cor-superficie-hover: #273549;
@@ -12,8 +8,6 @@
   --cor-destaque: #facc15;
   --cor-destaque-hover: #eab308;
   --sombra-padrao: 0 10px 25px rgba(0, 0, 0, 0.35);
-  --raio-borda: 14px;
-  --transicao: 0.25s ease;
 }
 
 * {
