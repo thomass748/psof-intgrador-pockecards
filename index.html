@@ -18,26 +18,24 @@
         alt="Logotipo do portal PokéCards TCG"
         class="logo-img"
       />
-      <span class="logo-texto">PokéCards <strong>TCG</strong></span>
+      <p class="logo-texto">PokéCards <strong>TCG</strong></p>
     </a>
 
-    <nav class="menu-principal" aria-label="Navegação principal">
-      <ul class="menu-lista">
-        <li><a href="index.html" class="menu-link ativo" aria-current="page">Início</a></li>
-        <li><a href="pages/fogo.html" class="menu-link">Fogo</a></li>
-        <li><a href="pages/agua.html" class="menu-link">Água</a></li>
-        <li><a href="pages/terra.html" class="menu-link">Terra</a></li>
-        <li><a href="pages/planta.html" class="menu-link">Planta</a></li>
-        <li><a href="equipe.html" class="menu-link">Equipe</a></li>
-      </ul>
-    </nav>
+    <ul class="menu-principal menu-lista" aria-label="Navegação principal">
+      <li><a href="index.html" class="menu-link ativo" aria-current="page">Início</a></li>
+      <li><a href="./pages/aba_fogo.html" class="menu-link">Fogo</a></li>
+      <li><a href="./pages/aba_agua.html" class="menu-link">Água</a></li>
+      <li><a href="./pages/aba_terra.html" class="menu-link">Terra</a></li>
+      <li><a href="./pages/aba_planta.html" class="menu-link">Planta</a></li>
+      <li><a href="./pages/equipe.html" class="menu-link">Equipe</a></li>
+    </ul>
   </header>
 
   <main>
     <!-- Seção 1: Hero / Apresentação do Portal -->
     <section class="hero container hero-grid" aria-labelledby="titulo-principal">
-      <hgroup class="hero-conteudo">
-        <span class="badge-projeto">Projeto Integrador Final • Consumo Assíncrono de API</span>
+      <article class="hero-conteudo">
+        <p class="badge-projeto">Projeto Integrador Final • Consumo Assíncrono de API</p>
         <h1 id="titulo-principal">
           Explore o Universo Pokémon em Cartas Colecionáveis estilo TCG
         </h1>
@@ -46,46 +44,45 @@
           <strong>PokéAPI</strong> em cartas colecionáveis interativas, organizadas por
           afinidade elemental com estatísticas, medidas convertidas e artes oficiais.
         </p>
-        <nav class="hero-acoes" aria-label="Ações principais">
-          <a href="#colecoes" class="btn-primario">Explorar Coleções Elementais</a>
-          <a href="equipe.html" class="btn-secundario">Conhecer a Equipe</a>
-        </nav>
-      </hgroup>
+        <ul class="hero-acoes" aria-label="Ações principais">
+          <li><a href="#colecoes" class="btn-primario">Explorar Coleções Elementais</a></li>
+          <li><a href="equipe.html" class="btn-secundario">Conhecer a Equipe</a></li>
+        </ul>
+      </article>
 
       <!-- Card Ilustrativo de Destaque (Prévia Visual do Estilo TCG) -->
-      <aside class="hero-destaque" aria-label="Exemplo ilustrativo de carta TCG">
+      <section class="hero-destaque" aria-label="Exemplo ilustrativo de carta TCG">
         <article class="card-preview tema-fogo">
-          <header class="card-preview-topo">
-            <span class="card-preview-nome">CHARIZARD</span>
-            <span class="card-preview-id">#006</span>
-          </header>
-          <figure class="card-preview-arte">
-            <img
-              src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png"
-              alt="Ilustração oficial do Charizard"
-            />
-          </figure>
-          <footer class="card-preview-info">
-            <span class="badge-tipo">FIRE / FLYING</span>
+          <section class="card-preview-topo">
+            <p class="card-preview-nome">CHARIZARD</p>
+            <p class="card-preview-id">#006</p>
+          </section>
+          <img
+            class="card-preview-arte"
+            src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png"
+            alt="Ilustração oficial do Charizard"
+          />
+          <section class="card-preview-info">
+            <p class="badge-tipo">FIRE / FLYING</p>
             <p>Altura: <strong>1.7 m</strong> • Peso: <strong>90.5 kg</strong></p>
-          </footer>
+          </section>
         </article>
-      </aside>
+      </section>
     </section>
 
     <!-- Seção 2: Contextualização Técnica (PokéAPI, Stack e Regras TCG) -->
     <section class="sobre-projeto container" aria-labelledby="titulo-arquitetura">
-      <header class="secao-cabecalho">
+      <section class="secao-cabecalho">
         <h2 id="titulo-arquitetura">Arquitetura &amp; Tecnologias do Portal</h2>
         <p>
           Integração completa entre Engenharia de Software, Frontend moderno e consumo de
           serviços RESTful.
         </p>
-      </header>
+      </section>
 
       <section class="grid-info" aria-label="Pilares técnicos">
         <article class="info-card">
-          <h3>🌐 PokéAPI v2 (Fonte de Dados)</h3>
+          <h3>PokéAPI v2 (Fonte de Dados)</h3>
           <p>
             Consumo direto da API pública <strong>RESTful</strong> com respostas em
             <strong>JSON aberto</strong>, política <strong>CORS liberada</strong> para chamadas no
@@ -94,7 +91,7 @@
         </article>
 
         <article class="info-card">
-          <h3>⚡ Stack Frontend &amp; Assincronismo</h3>
+          <h3>Stack Frontend &amp; Assincronismo</h3>
           <p>
             Estruturado com <strong>HTML5 semântico</strong>, estilização modular em
             <strong>CSS3 (Grid &amp; Flexbox)</strong> e lógica em
@@ -104,7 +101,7 @@
         </article>
 
         <article class="info-card">
-          <h3>🃏 Anatomia &amp; Regras TCG</h3>
+          <h3>Anatomia &amp; Regras TCG</h3>
           <p>
             Cada carta converte automaticamente decímetros para <strong>metros (m)</strong> e
             hectogramas para <strong>quilogramas (kg)</strong>, exibindo arte oficial, tipos e
@@ -116,40 +113,52 @@
 
     <!-- Seção 3: Vitrine de Acesso Rápido aos 4 Elementos -->
     <section id="colecoes" class="vitrine-elementos container" aria-labelledby="titulo-colecoes">
-      <header class="secao-cabecalho">
+      <section class="secao-cabecalho">
         <h2 id="titulo-colecoes">Selecione um Elemento para Abrir o Deck</h2>
         <p>Cada categoria carrega dinamicamente 6 cartas exclusivas direto da PokéAPI.</p>
-      </header>
+      </section>
 
-      <nav class="grid-elementos" aria-label="Decks elementais">
-        <a href="pages/fogo.html" class="deck-card deck-fogo">
-          <span class="deck-icone" aria-hidden="true">🔥</span>
-          <h3>Elemento Fogo</h3>
-          <p>Pokémon do tipo <strong>Fire</strong> com alta ofensiva.</p>
-          <span class="deck-cta">Ver 6 cartas &rarr;</span>
-        </a>
+      <ul class="grid-elementos" aria-label="Decks elementais">
+        <li>
+          <a href="pages/fogo.html" class="deck-card deck-fogo">
+            <article>
+              <h3>Elemento Fogo</h3>
+              <p>Pokémon do tipo <strong>Fire</strong> com alta ofensiva.</p>
+              <p class="deck-cta">Ver 6 cartas &rarr;</p>
+            </article>
+          </a>
+        </li>
 
-        <a href="pages/agua.html" class="deck-card deck-agua">
-          <span class="deck-icone" aria-hidden="true">💧</span>
-          <h3>Elemento Água</h3>
-          <p>Pokémon do tipo <strong>Water</strong> versáteis e equilibrados.</p>
-          <span class="deck-cta">Ver 6 cartas &rarr;</span>
-        </a>
+        <li>
+          <a href="pages/agua.html" class="deck-card deck-agua">
+            <article>
+              <h3>Elemento Água</h3>
+              <p>Pokémon do tipo <strong>Water</strong> versáteis e equilibrados.</p>
+              <p class="deck-cta">Ver 6 cartas &rarr;</p>
+            </article>
+          </a>
+        </li>
 
-        <a href="pages/terra.html" class="deck-card deck-terra">
-          <span class="deck-icone" aria-hidden="true">🪨</span>
-          <h3>Elemento Terra</h3>
-          <p>Pokémon do tipo <strong>Ground</strong> de alta resistência.</p>
-          <span class="deck-cta">Ver 6 cartas &rarr;</span>
-        </a>
+        <li>
+          <a href="pages/terra.html" class="deck-card deck-terra">
+            <article>
+              <h3>Elemento Terra</h3>
+              <p>Pokémon do tipo <strong>Ground</strong> de alta resistência.</p>
+              <p class="deck-cta">Ver 6 cartas &rarr;</p>
+            </article>
+          </a>
+        </li>
 
-        <a href="pages/planta.html" class="deck-card deck-planta">
-          <span class="deck-icone" aria-hidden="true">🌿</span>
-          <h3>Elemento Planta</h3>
-          <p>Pokémon do tipo <strong>Grass</strong> com habilidades naturais.</p>
-          <span class="deck-cta">Ver 6 cartas &rarr;</span>
-        </a>
-      </nav>
+        <li>
+          <a href="pages/planta.html" class="deck-card deck-planta">
+            <article>
+              <h3>Elemento Planta</h3>
+              <p>Pokémon do tipo <strong>Grass</strong> com habilidades naturais.</p>
+              <p class="deck-cta">Ver 6 cartas &rarr;</p>
+            </article>
+          </a>
+        </li>
+      </ul>
     </section>
   </main>
 
