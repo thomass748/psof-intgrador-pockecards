@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PokéCards TCG - Fogo</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/cards.css">
+  <link rel="stylesheet" href="../css/temas.css">
+</head>
+<body class="pagina-fogo">
+  <header class="topo">
+    <nav class="menu">
+      <a href="index.html" class="logo-link">
+        <img src="img/logo.png" alt="Logo do portal PokéCards TCG">
+        <span>PokéCards TCG</span>
+      </a>
+  <article class="menu-lista">
+        <p><a href="../index.html">Início</a></p>
+        <p><a href="./fogo.html">Fogo</a></p>
+        <p><a href="./agua.html">Água</a></p>
+        <p><a href="./terra.html">Terra</a></p>
+        <p><a href="./planta.html">Planta</a></p>
+      <p><a href="../equipe.html" class="ativo">Equipe</a></p> 
+      </article>
+    </nav>
+  </header>
+
+  <main class="conteudo">
+    <section class="cabecalho-pagina">
+      <h1>Cartas do Elemento Fogo</h1>
+      <p>Cartas carregadas dinamicamente pelo endpoint /api/v2/type/fire da PokéAPI.</p>
+    </section>
+
+    <section id="lista-cards" class="lista-cards"></section>
+  </main>
+
+  <footer class="rodape">
+    <div class="rodape-conteudo">
+      <span>PokéCards TCG - Projeto Integrador Final</span>
+      <span>Dados obtidos via PokéAPI (pokeapi.co)</span>
+    </div>
+  </footer>
+
+  <script src="../js/api.js"></script>
+  <script>
+    carregarCardsPorTipo("fire", "lista-cards");
+  </script>
+</body>
+</html>
