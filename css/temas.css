@@ -1,185 +1,131 @@
-:root {
-  --cor-fundo: #0f172a;
-  --cor-superficie: #1e293b;
-  --cor-superficie-hover: #273549;
-  --cor-borda: #334155;
-  --cor-texto: #f8fafc;
-  --cor-texto-suave: #94a3b8;
-  --cor-destaque: #facc15;
-  --cor-destaque-hover: #eab308;
-  --sombra-padrao: 0 10px 25px rgba(0, 0, 0, 0.35);
 
+body.pagina-fogo .topo {
+  border-bottom-color: #c84b31;
+}
+body.pagina-fogo .menu-lista a:hover,
+body.pagina-fogo .menu-lista a.ativo {
+  background-color: #c84b31;
+}
+body.pagina-fogo .cabecalho-pagina h1,
+body.pagina-fogo .card-hp {
+  color: #c84b31;
+}
+body.pagina-fogo .tcg-card {
+  background-color: #fff8f6;
+  border-color: #c84b31;
+}
+body.pagina-fogo .card-topo {
+  border-bottom-color: #c84b31;
+}
+body.pagina-fogo .card-imagem {
+  background-color: #fae8e4;
+  border-color: #c84b31;
+}
+body.pagina-fogo .barra-valor,
+body.pagina-fogo .btn-recarregar {
+  background-color: #c84b31;
 }
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+
+body.pagina-agua .topo {
+  border-bottom-color: #2563a6;
+}
+body.pagina-agua .menu-lista a:hover,
+body.pagina-agua .menu-lista a.ativo {
+  background-color: #2563a6;
+}
+body.pagina-agua .cabecalho-pagina h1,
+body.pagina-agua .card-hp {
+  color: #2563a6;
+}
+body.pagina-agua .tcg-card {
+  background-color: #f6faff;
+  border-color: #2563a6;
+}
+body.pagina-agua .card-topo {
+  border-bottom-color: #2563a6;
+}
+body.pagina-agua .card-imagem {
+  background-color: #e6f0fa;
+  border-color: #2563a6;
+}
+body.pagina-agua .barra-valor,
+body.pagina-agua .btn-recarregar {
+  background-color: #2563a6;
 }
 
-html {
-  scroll-behavior: smooth;
+
+body.pagina-terra .topo {
+  border-bottom-color: #9a6b32;
+}
+body.pagina-terra .menu-lista a:hover,
+body.pagina-terra .menu-lista a.ativo {
+  background-color: #9a6b32;
+}
+body.pagina-terra .cabecalho-pagina h1,
+body.pagina-terra .card-hp {
+  color: #9a6b32;
+}
+body.pagina-terra .tcg-card {
+  background-color: #fdfaf5;
+  border-color: #9a6b32;
+}
+body.pagina-terra .card-topo {
+  border-bottom-color: #9a6b32;
+}
+body.pagina-terra .card-imagem {
+  background-color: #f4ece0;
+  border-color: #9a6b32;
+}
+body.pagina-terra .barra-valor,
+body.pagina-terra .btn-recarregar {
+  background-color: #9a6b32;
 }
 
-body {
-  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  background-color: var(--cor-fundo);
-  color: var(--cor-texto);
-  line-height: 1.6;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
+
+body.pagina-planta .topo {
+  border-bottom-color: #2e7d4f;
+}
+body.pagina-planta .menu-lista a:hover,
+body.pagina-planta .menu-lista a.ativo {
+  background-color: #2e7d4f;
+}
+body.pagina-planta .cabecalho-pagina h1,
+body.pagina-planta .card-hp {
+  color: #2e7d4f;
+}
+body.pagina-planta .tcg-card {
+  background-color: #f6fcf8;
+  border-color: #2e7d4f;
+}
+body.pagina-planta .card-topo {
+  border-bottom-color: #2e7d4f;
+}
+body.pagina-planta .card-imagem {
+  background-color: #e6f4ec;
+  border-color: #2e7d4f;
+}
+body.pagina-planta .barra-valor,
+body.pagina-planta .btn-recarregar {
+  background-color: #2e7d4f;
 }
 
-main {
-  flex: 1;
-}
 
-img {
-  max-width: 100%;
-  display: block;
-}
-
-a {
-  text-decoration: none;
-  color: inherit;
-}
-
-ul {
-  list-style: none;
-}
-
-.container {
-  width: 100%;
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 1.25rem;
-}
-
-/* ==========================================================================
-   CABEÇALHO E NAVBAR UNIFICADA (RF02)
-   ========================================================================== */
-
-.cabecalho {
-  background-color: rgba(15, 23, 42, 0.95);
-  border-bottom: 1px solid var(--cor-borda);
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  backdrop-filter: blur(8px);
-}
-
-.nav-container {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  min-height: 72px;
-  gap: 1rem;
-  flex-wrap: wrap;
-  padding-top: 0.5rem;
-  padding-bottom: 0.5rem;
-}
-
-.logo-link {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-}
-
-.logo-img {
-  width: 40px;
-  height: 40px;
-  object-fit: contain;
-}
-
-.logo-texto {
-  font-size: 1.35rem;
-  letter-spacing: 0.5px;
-  color: var(--cor-texto);
-}
-
-.logo-texto strong {
-  color: var(--cor-destaque);
-}
-
-.menu-lista {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  flex-wrap: wrap;
-}
-
-.menu-link {
-  display: inline-block;
-  padding: 0.5rem 0.95rem;
-  border-radius: 8px;
-  font-size: 0.95rem;
-  font-weight: 600;
-  color: var(--cor-texto-suave);
-  transition: background-color var(--transicao), color var(--transicao);
-}
-
-.menu-link:hover {
-  background-color: var(--cor-superficie);
-  color: var(--cor-texto);
-}
-
-.menu-link.ativo {
-  background-color: var(--cor-destaque);
-  color: #0f172a;
-}
-
-/* ==========================================================================
-   SEÇÃO HERO (INDEX.HTML)
-   ========================================================================== */
-
-.hero {
-  padding: 4rem 0 3.5rem;
-  background: radial-gradient(circle at top right, rgba(250, 204, 21, 0.08), transparent 55%);
-}
-
-.hero-grid {
-  display: grid;
-  align-items: center;
-}
-
-.badge-projeto {
-  display: inline-block;
-  background-color: rgba(250, 204, 21, 0.14);
-  color: var(--cor-destaque);
-  border: 1px solid rgba(250, 204, 21, 0.35);
-  padding: 0.35rem 0.85rem;
-  border-radius: 999px;
-  font-size: 0.82rem;
-  font-weight: 700;
-  margin-bottom: 1rem;
-}
-
-.hero-conteudo h1 {
-  font-size: clamp(1.9rem, 3.5vw, 2.85rem);
-  line-height: 1.2;
-  margin-bottom: 1.1rem;
-}
-
-.hero-descricao {
-  color: var(--cor-texto-suave);
-  font-size: 1.05rem;
-  margin-bottom: 1.75rem;
-  max-width: 60ch;
-}
-
-.hero-acoes {
-  display: flex;
-  gap: 1rem;
-  flex-wrap: wrap;
-}
-
-.btn-primario,
-.btn-secundario {
-  display: inline-block;
-  padding: 0.65rem 1.25rem;
-  border-radius: var(--raio-borda);
-  font-size: 0.95rem;
-  font-weight: 600;
-  transition: background-color var(--transicao), color var(--transicao);
-}
+.badge-fire { background-color: #c84b31; }
+.badge-water { background-color: #2563a6; }
+.badge-ground { background-color: #9a6b32; }
+.badge-rock { background-color: #7d745c; }
+.badge-grass { background-color: #2e7d4f; }
+.badge-poison { background-color: #7e3f8f; }
+.badge-flying { background-color: #5d7ea6; }
+.badge-normal { background-color: #6f706b; }
+.badge-electric { background-color: #b58900; }
+.badge-ice { background-color: #3d8fa6; }
+.badge-fighting { background-color: #9e3128; }
+.badge-psychic { background-color: #b83b6e; }
+.badge-bug { background-color: #6b8028; }
+.badge-ghost { background-color: #544673; }
+.badge-dragon { background-color: #4a3f9c; }
+.badge-dark { background-color: #423b37; }
+.badge-steel { background-color: #5e6d7a; }
+.badge-fairy { background-color: #b35f84; }
